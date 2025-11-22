@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register Form</title>
+    <!-- font awesom cdnjs -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body background="./images/bg.webp">
+    <center>
+        <!-- icon -->
+        <i class="fa-solid fa-house fa-beat fa-3x"></i>
+        <h1>Register Form</h1>
+        <p>Fill the details...</p>
+        <form>
+            <!-- Username -->
+            <div>
+                <label for="uname"> Username :
+                    <input id="uname" type="text" placeholder="Username please">
+                </label>
+            </div>
+            <br>
+            <!-- password -->
+            <div>
+                <label for="password"> Password :
+                    <input id="password" type="password" placeholder="Password please">
+                </label>
+            </div>
+            <br>
+            <!-- mobile -->
+            <div>
+                <label for="mobile"> Mobile :
+                    <input id="mobile" type="tel" placeholder="Mobile please">
+                </label>
+            </div>
+            <br>
+            <!-- email -->
+            <div>
+                <label for="mail"> Email :
+                    <input id="mail" type="email" placeholder="Email please">
+                </label>
+            </div>
+            <br>
+            <!-- Address -->
+            <div>
+                <label for="addr"> Address :
+                    <textarea name="" id="addr" cols="50" rows="5"></textarea>
+                </label>
+            </div>
+            <br>
+            <!-- dob -->
+            <div>
+                <label for="dob"> DOB :
+                    <input id="dob" type="date">
+                </label>
+            </div>
+            <br>
+            <!-- gender -->
+            <div>
+                <label for="gender"> Gender : </label>
+                <label for="male">
+                    <input type="radio" name="gender" id="male"> Male
+                </label>
+                <label for="female">
+                    <input type="radio" name="gender" id="female"> Female
+                </label>
+                <label for="others">
+                    <input type="radio" name="gender" id="others"> Others
+                </label>
+            </div>
+            <br>
+            <!-- check box -->
+            <div>
+                <label for="hobbies">Hobbies : </label>
+                <label for="Travelling">
+                    <input type="checkbox" id="Travelling"> Travelling
+                </label>
+                <label for="Driving">
+                    <input type="checkbox" id="Driving"> Driving
+                </label>
+                <label for="Reading">
+                    <input type="checkbox" id="Reading"> Reading
+                </label>
+            </div>
+            <br>
+            <!-- dropdown -->
+            <div>
+                <label for="city">City</label>
+                <select name="" id="city">
+                    <option hidden disabled selected>Choose A Place</option>
+                    <option value="Kakkanad">Kakkanad</option>
+                    <option value="Vypin">Vypin</option>
+                    <option value="Edapilly">Edapilly</option>
+                    <option value="Kochi">Kochi</option>
+                </select>
+            </div>
+            <br>
+            <!-- file input -->
+            <div>
+                <label> Upload CV :
+                    <input type="file">
+                </label>
+            </div>
+            <br>
+            <!--  -->
+            <div>
+                <label>
+                    <img width="70px" height="70px" src="./images/Profile icon.png" alt="">
+                    <input type="file" hidden>
+                </label>
+            </div>
+            <br>
+            <!-- button -->
+            <div>
+                <button type="submit">Register</button>
+                <input type="button" value="Cancel">
+            </div>
+        </form>
+    </center>
+</body>
+
+</html>

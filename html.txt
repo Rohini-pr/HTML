@@ -1,0 +1,52 @@
+
+
+        HTML - (Hyper Text Markup Language) - Web development
+        ------------------------------------------------------
+
+        1. Markup Language
+        2. Basic HTML Structure
+        3. HTML Elements : <starting-tag> content </closing-tag>
+        4. HTML 5
+
+        5. Semantic Tags - SEO friendly
+                - header, aside, section, footer
+
+        6. Basic Tags
+                - Heading : h1 - h6 tag
+                - Paragraph : p tag 
+                - Bold : b tag
+                - To bold content with emphasise : strong tag
+                - To display as in Itallics : use em / i tag
+                - To highlight content : mark tag 
+                - To strike through content : s tag 
+                - To display content as superlative : sup tag 
+                - To display content as subscript : sub tag 
+                - To display horizontal line : hr tag 
+                - To redirect from webpage : a tag 
+                - To break the line : br tag
+                - Ordered list - ol tag
+                - Unordered list - ul tag 
+                - Description List - dl tag, dt tag, dd tag
+                - table : table tag 
+                        - thead tag and tbody tag
+                        - tr tag : to display content in a row
+                        - th / td : used to dividing row into columns
+                - image : img tag
+                - video tag
+                - to embed data from another website - iframe tag  
+                - container Tags : block Elements
+                        - div tag
+                        - section tag
+        7. According Tag display on web page
+                - Block Elements - html Elements display using entire width of the browser : h1-h6 tag, p tag, hr tag, div tag
+                - Inline Elements - html Elements display in same line : a tag, img tag, video tag 
+        8. Form : Inorder input user data 
+                - form tag
+                - label tag
+                - input tag 
+                - textArea tag
+                
+                
+
+
+
